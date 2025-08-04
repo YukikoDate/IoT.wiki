@@ -36,67 +36,63 @@ If you're using Windows, click the "here" link inside the red box.
 
 ## Step 2: Create a New Project
 
-1. Launch e² studio.
-<img width="678" height="310" alt="image" src="https://github.com/user-attachments/assets/898e6a02-6973-42c8-b167-a912ee933b58" />
+1. Launch e² studio.  
+<img src="https://github.com/user-attachments/assets/898e6a02-6973-42c8-b167-a912ee933b58" width="452" height="207" />
 
-2. Select `File > New > Renesas C/C++ Project > Renesas RA`.
-<img width="980" height="164" alt="image" src="https://github.com/user-attachments/assets/01e74741-cc27-476b-bab1-93cf4c2103e0" />
+2. Select `File > New > Renesas C/C++ Project > Renesas RA`.  
+<img src="https://github.com/user-attachments/assets/01e74741-cc27-476b-bab1-93cf4c2103e0" width="653" height="109" />
 
-"Renesas RA C/C++ Project " and click "Next".
+"Renesas RA C/C++ Project " and click "Next".  
+<img src="https://github.com/user-attachments/assets/df550271-e27e-49c2-a674-a4db6525d250" width="384" height="294" />
 
-<img width="576" height="441" alt="image" src="https://github.com/user-attachments/assets/df550271-e27e-49c2-a674-a4db6525d250" />
+3. Project name Write any name and click "Next"  
+<img src="https://github.com/user-attachments/assets/cc1482c5-5bcf-47de-a9e1-f60723010d11" width="656" height="248" />
 
-3. Project name Write any name and click "Next"
-<img width="984" height="372" alt="image" src="https://github.com/user-attachments/assets/cc1482c5-5bcf-47de-a9e1-f60723010d11" />
+4. Choose `FPB-RA0E1` as your board.  
+<img src="https://github.com/user-attachments/assets/c51ed05f-ff20-40a9-a18b-6336d2f68909" width="367" height="306" />
 
-4. Choose `FPB-RA0E1` as your board.
-<img width="551" height="459" alt="image" src="https://github.com/user-attachments/assets/c51ed05f-ff20-40a9-a18b-6336d2f68909" />
+5. Confirm the settings in the red framed areas and click "Next.  
+<img src="https://github.com/user-attachments/assets/0fa2a011-08f1-4a66-a536-0759eec4dbee" width="523" height="479" />
 
-5. Confirm the settings in the red framed areas and click "Next.
-<img width="785" height="719" alt="image" src="https://github.com/user-attachments/assets/0fa2a011-08f1-4a66-a536-0759eec4dbee" />
-
-6.Set the following:
+6. Set the following:
    - **Artifact Type**: `Executable`
-   - **RTOS**: `No RTOS`
-<img width="966" height="382" alt="image" src="https://github.com/user-attachments/assets/e646a2de-2835-4ffb-9880-700661d27405" />
+   - **RTOS**: `No RTOS`  
+<img src="https://github.com/user-attachments/assets/e646a2de-2835-4ffb-9880-700661d27405" width="644" height="255" />
 
-7.Set Template type `Bare Metal - Minimal`
-- Bare Metal - Blinky will generate an application which toggles all on board LEDs determined from the BSP using a simple software delay.
-- Bare Metal - Minimal will generate an empty application with basic C-runtime setup but no executable code.
-<img width="661" height="577" alt="image" src="https://github.com/user-attachments/assets/36c15478-6890-4d80-bc7b-802541a941b0" />
-
+7. Set Template type `Bare Metal - Minimal`  
+- Bare Metal - Blinky will generate an application which toggles all on board LEDs determined from the BSP using a simple software delay.  
+- Bare Metal - Minimal will generate an empty application with basic C-runtime setup but no executable code.  
+<img src="https://github.com/user-attachments/assets/36c15478-6890-4d80-bc7b-802541a941b0" width="440" height="384" />
 
 ---
 
 ## Step 3: Configure FSP
 
-1. Open the **Configuration.xml** file.
-<img width="560" height="451" alt="image" src="https://github.com/user-attachments/assets/e55a66ff-80f0-43a4-a86c-2c40cca1fa40" />
+1. Open the **Configuration.xml** file.  
+<img src="https://github.com/user-attachments/assets/e55a66ff-80f0-43a4-a86c-2c40cca1fa40" width="373" height="300" />
 
-2. Set up the clock tree.
-<img width="692" height="461" alt="image" src="https://github.com/user-attachments/assets/4b327b67-1fc3-4f7d-90b5-6a0a50b9f33c" />
+2. Set up the clock tree.  
+<img src="https://github.com/user-attachments/assets/4b327b67-1fc3-4f7d-90b5-6a0a50b9f33c" width="461" height="307" />
 
-In the program being described we require a timer with period 500ms. As this cannot be created with a supply clock (CK00) of 32MHz we must reduce it down to a more sensible value of 62.5kHz. Click TAU CK00 Div /1 and select TAU CK00 Div /512 from the list.
+In the program being described we require a timer with period 500ms. As this cannot be created with a supply clock (CK00) of 32MHz we must reduce it down to a more sensible value of 62.5kHz. Click TAU CK00 Div /1 and select TAU CK00 Div /512 from the list.  
+<img src="https://github.com/user-attachments/assets/d0db70ad-f72f-4672-935d-568118d40069" width="466" height="348" />
 
-<img width="699" height="522" alt="image" src="https://github.com/user-attachments/assets/d0db70ad-f72f-4672-935d-568118d40069" />
+3. Configure **pins** to control LED1 (P008).  
+<img src="https://github.com/user-attachments/assets/f1944145-4977-4bb3-9a11-d8c8d804aa84" width="487" height="334" />
 
+4. Set the "Mode" to `Output mode (Initial High)`  
+<img src="https://github.com/user-attachments/assets/fb18fb00-6c46-49ab-95e8-e1a82722572b" width="589" height="255" />
 
-3. Configure **pins** to control LED1 (P008).
-<img width="730" height="501" alt="image" src="https://github.com/user-attachments/assets/f1944145-4977-4bb3-9a11-d8c8d804aa84" />
+5. Control LED2 (P009), set the "Mode" to `Output mode (Initial Low)`  
+<img src="https://github.com/user-attachments/assets/6e131c15-07fa-4711-b7a7-c342e2fdcbea" width="599" height="241" />
 
-4. Set the "Mode" to `Output mode (Initial High)`
-<img width="884" height="383" alt="image" src="https://github.com/user-attachments/assets/fb18fb00-6c46-49ab-95e8-e1a82722572b" />
+6. Select the "Stack" tab  
+<img src="https://github.com/user-attachments/assets/b4b3a8fe-a32f-446a-acf1-7a2eb0f420e1" width="590" height="242" />
 
-5. Control LED2 (P009), set the "Mode" to `Output mode (Initial Low)`
-<img width="899" height="361" alt="image" src="https://github.com/user-attachments/assets/6e131c15-07fa-4711-b7a7-c342e2fdcbea" />
+7. Select "New Stack"
 
-6. Select the "Stack" tab
-<img width="886" height="363" alt="image" src="https://github.com/user-attachments/assets/b4b3a8fe-a32f-446a-acf1-7a2eb0f420e1" />
-
-7. Select "New Stack "
-
-Select `Timers > Timer, Independent Channel, 16-bit and 8-bit Timer Operation (r_tau)`
-<img width="809" height="568" alt="image" src="https://github.com/user-attachments/assets/77059908-bacd-4eaf-a561-bd1141648157" />
+Select `Timers > Timer, Independent Channel, 16-bit and 8-bit Timer Operation (r_tau)`  
+<img src="https://github.com/user-attachments/assets/77059908-bacd-4eaf-a561-bd1141648157" width="539" height="379" />
 
 ---
 
@@ -123,6 +119,7 @@ void hal_entry(void)
         R_BSP_SoftwareDelay(500, BSP_DELAY_UNITS_MILLISECONDS);
     }
 }
+
 
 ```
 

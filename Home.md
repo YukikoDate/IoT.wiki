@@ -15,5 +15,3 @@ This Wiki provides step-by-step guidance to help you get started with FSP-based 
 | FPB-RA8E1      | Blinky from Scratch |
 
 ---
-
-*This Wiki is maintained by the RA FSP community. Contributions are welcome!*

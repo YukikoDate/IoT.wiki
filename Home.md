@@ -1,25 +1,6 @@
-<html>
-<body>
-<h2>Welcome</h2>
-<p>Welcome to the Renesas FSP Wiki!</p>
-<p>This Wiki provides step-by-step guidance to help you get started with FSP-based development on RA family MCUs. Whether you're new to embedded systems or just new to Renesas, you'll find useful information here.</p>
-<hr>
-<h2>Quick Start Guide</h2>
+# Renesas FSP Wiki (Proposal)
 
-| MCU Series | Getting Started Link |
-|------------|-----------------------|
-| RA0E1      | [Blinky from Scratch](https://github.com/YukikoDate/IoT/wiki/Blinky-from-Scratch-for-FPB%E2%80%90RA0E1) |
-| RA6M5      | Blinky from Scratch |
-| RA8E1      | Blinky from Scratch |
-
-
-
-<hr>
-<p><em>This Wiki is maintained by the RA FSP community. Contributions are welcome!</em></p></body></html><!--EndFragment-->
-</body>
-</html># Renesas FSP Wiki (Proposal)
-
-This is a proposal to create a Renesas FSP Wiki, inspired by the [[Renesas Arduino Wiki](https://github.com/renesas/Arduino/wiki)](https://github.com/renesas/Arduino/wiki), to support developers using RA family MCUs with FSP.
+This is a proposal to create a Renesas FSP Wiki, inspired by the [Renesas Arduino Wiki](https://github.com/renesas/Arduino/wiki), to support developers using RA family MCUs with FSP.
 
 ---
 
@@ -35,7 +16,7 @@ This Wiki provides step-by-step guidance to help you get started with FSP-based 
 
 | MCU Series | Getting Started Link |
 |------------|-----------------------|
-| RA0E1      | [Blinky from Scratch](https://www.renesas.com/ja/document/gde/ra0e1-group-fpb-ra0e1-tutorial?language=en&r=25539626) |
+| RA0E1      | [Blinky from Scratch](https://github.com/YukikoDate/IoT/wiki/Blinky-from-Scratch-for-FPB%E2%80%90RA0E1) |
 | RA6M5      | Blinky from Scratch |
 | RA8E1      | Blinky from Scratch |
 

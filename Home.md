@@ -34,7 +34,7 @@ This Wiki provides step-by-step guidance to help you get started with FSP-based 
 
 | MCU Series | Getting Started Link |
 |------------|-----------------------|
-| RA0E1      | [Blinky from Scratch](https://github.com/YukikoDate/IoT/wiki/Blinky-from-Scratch-for-FPB%E2%80%90RA0E1) |
+| RA0E1      | [Blinky from Scratch](https://www.renesas.com/ja/document/gde/ra0e1-group-fpb-ra0e1-tutorial?language=en&r=25539626) |
 | RA6M5      | Blinky from Scratch |
 | RA8E1      | Blinky from Scratch |
 

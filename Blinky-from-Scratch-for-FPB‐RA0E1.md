@@ -1,4 +1,4 @@
-# RA0E1 Tutorial – Getting Started with FPB-RA0E1
+# Getting Started with FPB-RA0E1
 
 This guide helps you get started with the RA0E1 Fast Prototyping Board (FPB-RA0E1) using e² studio and the Flexible Software Package (FSP).
 

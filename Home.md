@@ -34,7 +34,7 @@ This Wiki provides step-by-step guidance to help you get started with FSP-based 
 
 | MCU Series | Getting Started Link                                                                    |
 | ---------- | --------------------------------------------------------------------------------------- |
-| RA0E1      | [[Blinky from Scratch](https://github.com/renesas/RA0E1-Blinky/wiki/Blinky-from-Scratch)](https://github.com/renesas/RA0E1-Blinky/wiki/Blinky-from-Scratch) |
+| RA0E1      | [[Blinky from Scratch](https://github.com/YukikoDate/IoT/wiki/Blinky-from-Scratch-for-FPB%E2%80%90RA0E1)](https://github.com/renesas/RA0E1-Blinky/wiki/Blinky-from-Scratch) |
 | RA6M5      | [[Blinky from Scratch](https://github.com/renesas/RA6M5-Blinky/wiki/Blinky-from-Scratch)](https://github.com/renesas/RA6M5-Blinky/wiki/Blinky-from-Scratch) |
 | RA8E1      | [[Blinky from Scratch](https://github.com/renesas/RA8E1-Blinky/wiki/Blinky-from-Scratch)](https://github.com/renesas/RA8E1-Blinky/wiki/Blinky-from-Scratch) |
 

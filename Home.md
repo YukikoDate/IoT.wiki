@@ -1,9 +1,3 @@
-# Renesas FSP Wiki (Proposal)
-
-This is a proposal to create a Renesas FSP Wiki, inspired by the [Renesas Arduino Wiki](https://github.com/renesas/Arduino/wiki), to support developers using RA family MCUs with FSP.
-
----
-
 ## Welcome
 
 Welcome to the Renesas FSP Wiki!

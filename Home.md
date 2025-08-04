@@ -1,7 +1,6 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Renesas FSP Wiki </h1>
-<hr>
 <h2>Welcome</h2>
 <p>Welcome to the Renesas FSP Wiki!</p>
 <p>This Wiki provides step-by-step guidance to help you get started with FSP-based development on RA family MCUs. Whether you're new to embedded systems or just new to Renesas, you'll find useful information here.</p>

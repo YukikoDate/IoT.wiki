@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Renesas FSP Wiki (Proposal)</h1>
+<!--StartFragment--><html><head></head><body><h1>Renesas FSP Wiki </h1>
 <p>This is a proposal to create a Renesas FSP Wiki, inspired by the <a href="https://github.com/renesas/Arduino/wiki">Renesas Arduino Wiki</a>, to support developers using RA family MCUs with FSP.</p>
 <hr>
 <h2>Table of Contents</h2>
